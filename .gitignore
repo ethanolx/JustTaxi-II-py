@@ -1,0 +1,17 @@
+# Python Virtual Environment
+.venv/
+
+# Dask Worker Space
+dask-worker-space/
+
+# Python Cache Binaries
+**/__pycache__/
+
+# MLFlow Runs
+mlruns/
+
+# Temporary Files
+tmp/
+
+# Compiled Executable
+JustTaxi-GUI.exe
